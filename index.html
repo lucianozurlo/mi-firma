@@ -1,0 +1,201 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mi firma</title>
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/fav.png" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="assets/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="assets/css/font-awesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="assets/css/uicons-regular-rounded.css"
+    />
+    <link rel="stylesheet" type="text/css" href="assets/css/animate.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/slick.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/off-canvas.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="assets/css/magnific-popup.css"
+    />
+    <link rel="stylesheet" type="text/css" href="assets/css/rsmenu-main.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/rs-spacing.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/responsive.css" />
+    <link rel="stylesheet" type="text/css" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/layout.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/custom.css" />
+
+    <link href="static/css/main.b5384e7d.css" rel="stylesheet" />
+    <link rel="stylesheet" href="static/fonts/pulso.css" type="text/css" />
+
+    <script type="text/javascript">
+      function ejecutar(idelemento) {
+        var aux = document.createElement("div");
+        aux.setAttribute("contentEditable", true);
+        aux.innerHTML = document.getElementById(idelemento).innerHTML;
+        aux.setAttribute(
+          "onfocus",
+          "document.execCommand('selectAll',false,null)"
+        );
+        document.body.appendChild(aux);
+        aux.focus();
+        document.execCommand("copy");
+        document.body.removeChild(aux);
+      }
+    </script>
+    <style>
+      #somostelecom {
+        display: none;
+      }
+    </style>
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-FZ6K8QDQTF"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-FZ6K8QDQTF");
+    </script>
+  </head>
+
+  <body class="content">
+    <div class="offwrap"></div>
+    <header><img src="assets/img/telecom-logo.svg" alt="" /></header>
+    <div id="pre-load">
+      <div id="loader" class="loader">
+        <div class="loader-container">
+          <div class="loader-icon">
+            <img src="assets/img/fav.png" alt="CI" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="main-content">
+      <div class="rs-breadcrumbs img7">
+        <div class="container">
+          <div
+            class="breadcrumbs-inner shop-style comuTips"
+            style="padding: 100px 0px 20px 0px"
+          >
+            <h4>Identidad Teco</h4>
+            <h1>¡Creá tu firma!</h1>
+            <p class="desc">
+              Ingresá tus datos y agregala en tu Outlook.<br />
+              Algunos datos son opcionales.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="rs-inner-blog pt-20 mt-35 pb-20 md-pt-10 md-pb-30">
+        <div class="container">
+          <div class="row" style="margin: 0 20px">
+            <div class="col-lg-9 col-md-6 mb-25m">
+              <div id="mifirma" class="fullpage">
+                <div id="root"></div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-25m">
+              <div id="aplicarFirma">
+                <div class="container">
+                  <div class="row">
+                    <div class="col-md-12">
+                      <h4>Agregá la firma en tu Outlook</h4>
+                      <button onclick="ejecutar('miFirma')">
+                        COPIAR MI FIRMA
+                      </button>
+                      <ol>
+                        <li>Ingresá a Outlook</li>
+                        <li>
+                          En la pestaña <strong>Inicio</strong>, seleccioná
+                          <strong>Nuevo mensaje de correo electrónico</strong>.
+                        </li>
+                        <li>
+                          En la pestaña <strong>Mensaje</strong>, en el grupo
+                          <strong>Incluir (o Insertar)</strong>, seleccioná
+                          <strong>Firma</strong> > <strong>Firmas</strong>.
+                        </li>
+                        <li>
+                          En <strong>Seleccionar firma para editar</strong>,
+                          elegí <strong>Nueva</strong>, y, en el cuadro de
+                          diálogo <strong>Nueva firma</strong> escribí un
+                          <em>nombre</em> para la firma.
+                        </li>
+                        <li>
+                          En <strong>Elegir firma predeterminada</strong>, seguí
+                          estos pasos:
+                        </li>
+                        <ol style="list-style-type: circle">
+                          <li>
+                            En la lista <strong>Cuenta de correo</strong>,
+                            seleccioná tu cuenta de e-mail para asociarla con la
+                            firma.
+                          </li>
+                          <li>
+                            En las listas <strong>Mensajes nuevos</strong> y
+                            <strong>Respuestas o reenvíos</strong> elegí la
+                            firma que querés agregar a todos los nuevos mensajes
+                            de correo. Si no deseás firmar automáticamente los
+                            mensajes de correo, aceptá la opción
+                            predeterminada<strong>(ninguno)</strong>.
+                          </li>
+                        </ol>
+                        <li>
+                          En <strong>Editar firma</strong>, pegá la
+                          <em>firma</em> presionando Ctrl+V, y luego hacé clic
+                          en <strong>Aceptar</strong>.
+                        </li>
+                      </ol>
+                      <p>
+                        ¡Listo! Ahora tus mails tienen tu firma actualizada.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="text/javascript" src="static/js/main.65ee35c9.js"></script>
+
+    <script src="assets/js/modernizr-2.8.3.min.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery.nav.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/skill.bars.jquery.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/waypoints.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <script src="assets/js/contact.form.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
